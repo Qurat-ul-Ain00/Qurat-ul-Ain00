@@ -51,7 +51,7 @@ Also in my repositories: [a text summarizer built on a local LLaMA model](https:
 
 ## Toolkit
 
-<img src="assets/toolkit.svg" alt="Python, C++, NumPy, Pandas, Scikit-learn, Streamlit, FastAPI, Git and GitHub" width="100%">
+<img src="assets/toolkit.svg" alt="Toolkit: languages, environments, data science, machine learning, NLP, development and testing" width="100%">
 
 <img src="assets/divider-wave.svg" width="100%" alt="">
 
